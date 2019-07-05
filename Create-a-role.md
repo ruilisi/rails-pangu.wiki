@@ -1,4 +1,3 @@
-## Create a role
 
 ### Generate role model
 
